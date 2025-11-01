@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Welcome to the Emmanuel Chamber of Commerce - supporting businesses and community growth.">
+  <title>Emmanuel Chamber of Commerce</title>
+  <link rel="stylesheet" href="style/normalize.css">
+  <link rel="stylesheet" href="style/base.css">
+  <link rel="stylesheet" href="style/larger.css">
+</head>
+<body>
+  <header>
+    <img src="images/logo.svg" alt="Chamber Logo" width="80" height="80">
+    <h1>Emmanuel Chamber of Commerce</h1>
+    <button id="menu" class="hamburger" aria-label="Toggle navigation">&#9776;</button>
+    <nav id="nav" class="navigation">
+      <ul>
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="discovery.html">Discover</a></li>
+        <li><a href="directory.html">Directory</a></li>
+        <li><a href="join.html">Join</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h2>Welcome to Our Chamber</h2>
+      <p>Connecting local businesses and empowering our community.</p>
+    </section>
+
+    <section class="events">
+      <h3>Upcoming Events</h3>
+      <ul>
+        <li>📅 Business Networking Night – Nov 10, 2025</li>
+        <li>🎉 Annual Awards Banquet – Dec 5, 2025</li>
+      </ul>
+    </section>
+
+    <section class="weather">
+      <h3>Current Weather</h3>
+      <p id="weather-info">Loading weather...</p>
+    </section>
+
+    <section class="spotlight">
+      <h3>Member Spotlights</h3>
+      <div id="spotlight-container"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year"></span> Emmanuel Chamber of Commerce | Last Updated: <span id="lastModified"></span></p>
+    <div class="social">
+      <a href="#"><img src="images/facebook.svg" alt="Facebook"></a>
+      <a href="#"><img src="images/twitter-x.svg" alt="Twitter"></a>
+      <a href="#"><img src="images/linkedin.svg" alt="LinkedIn"></a>
+    </div>
+  </footer>
+
+  <script src="scripts/main.js"></script>
+  <script src="scripts/directory.js"></script>
+  <script src="scripts/courses.js"></script>
+  <script src="scripts/navigation.js"></script>
+  <script src="scripts/weather.js"></script>
+</body>
+</html>
